@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-labelledby="walden-title walden-desc">
+  <title id="walden-title">瓦尔登湖畔的小木屋</title>
+  <desc id="walden-desc">薄雾笼罩的湖边，一间亮着暖光的小木屋立在松林之间，湖面上有它的倒影和一叶小舟。</desc>
+  <defs>
+    <linearGradient id="walden-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dce4dc"/>
+      <stop offset="0.62" stop-color="#d4ded8"/>
+      <stop offset="1" stop-color="#c8d6d1"/>
+    </linearGradient>
+    <linearGradient id="walden-lake" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c7d6d1"/>
+      <stop offset="0.6" stop-color="#bccdc7"/>
+      <stop offset="1" stop-color="#aebfba"/>
+    </linearGradient>
+    <radialGradient id="walden-sun" cx=".4" cy=".35" r=".8">
+      <stop offset="0" stop-color="#f1e0bd"/>
+      <stop offset="1" stop-color="#e3cba0"/>
+    </radialGradient>
+    <linearGradient id="walden-cabin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#91664a"/>
+      <stop offset="1" stop-color="#7e563d"/>
+    </linearGradient>
+    <filter id="walden-grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="560" fill="url(#walden-sky)"/>
+
+  <circle cx="602" cy="128" r="80" fill="#ead9b7" opacity=".24"/>
+  <circle cx="602" cy="128" r="58" fill="url(#walden-sun)"/>
+
+  <g fill="none" stroke="#5d6b60" stroke-width="1.5" stroke-linecap="round" opacity=".6">
+    <path d="M214 98 C 224 90 234 90 244 98 C 252 90 262 90 272 98"/>
+    <path d="M172 134 C 180 128 188 128 196 134 C 202 128 210 128 218 134"/>
+    <path d="M442 80 C 449 74 456 74 463 80 C 469 74 476 74 483 80"/>
+  </g>
+
+  <path d="M0 288 C 92 264 170 248 268 260 C 362 272 424 250 508 238 C 606 224 690 236 800 220 L800 352 L0 352 Z" fill="#aab7a7"/>
+  <path d="M0 316 C 110 288 204 286 300 300 C 390 313 476 288 572 284 C 660 280 728 286 800 274 L800 352 L0 352 Z" fill="#8f9f8f"/>
+
+  <rect x="0" y="336" width="800" height="224" fill="url(#walden-lake)"/>
+  <path d="M0 336 H800" stroke="#748778" stroke-opacity=".5" stroke-width="1.5"/>
+
+  <g opacity=".22" fill="#4a5f53">
+    <path d="M60 350 L118 350 L92 430 Z"/>
+    <path d="M676 350 L732 350 L704 408 Z"/>
+    <rect x="252" y="352" width="112" height="82" fill="#6e543d"/>
+    <path d="M252 352 L308 334 L364 352 Z" fill="#3e423b"/>
+  </g>
+
+  <g fill="none" stroke="#e2ebe6" stroke-linecap="round" stroke-width="1.5" opacity=".5">
+    <path d="M414 376 H506"/>
+    <path d="M448 394 H584"/>
+    <path d="M340 412 H420"/>
+    <path d="M534 426 H652"/>
+    <path d="M162 438 H246"/>
+    <path d="M592 462 H684"/>
+  </g>
+  <g fill="none" stroke="#7e9790" stroke-linecap="round" stroke-width="1.2" opacity=".5">
+    <path d="M470 358 H548"/>
+    <path d="M392 404 H470"/>
+    <path d="M606 388 H680"/>
+    <path d="M228 386 H298"/>
+    <path d="M452 478 H552"/>
+  </g>
+
+  <path d="M0 330 C 90 322 164 326 238 332 C 330 340 414 330 498 322 C 590 314 696 320 800 308 L800 346 L0 346 Z" fill="#6f7d65"/>
+  <path d="M0 338 C 120 332 198 342 292 340 C 386 338 454 334 546 338 C 644 342 708 332 800 334 L800 350 L0 350 Z" fill="#5e6d59"/>
+
+  <g>
+    <rect x="170" y="132" width="11" height="200" fill="#4c3f34"/>
+    <path d="M176 90 L112 206 L142 206 L92 274 L126 274 L68 330 L284 330 L226 274 L260 274 L210 206 L240 206 Z" fill="#41564a"/>
+    <path d="M176 88 L132 178 L156 178 L120 240 L148 240 L106 300 L246 300 L204 240 L232 240 L196 178 L220 178 Z" fill="#52685a" opacity=".85"/>
+  </g>
+  <g>
+    <rect x="64" y="234" width="8" height="96" fill="#4c3f34"/>
+    <path d="M68 196 L26 264 L44 264 L10 318 L126 318 L92 264 L110 264 Z" fill="#4a6052"/>
+  </g>
+  <g>
+    <rect x="678" y="210" width="9" height="120" fill="#4c3f34"/>
+    <path d="M683 166 L631 242 L653 242 L614 292 L644 292 L596 336 L770 336 L722 292 L752 292 L713 242 L735 242 Z" fill="#465b4e"/>
+    <path d="M683 168 L650 224 L668 224 L640 268 L662 268 L628 310 L738 310 L704 268 L726 268 L698 224 L716 224 Z" fill="#52685a" opacity=".72"/>
+  </g>
+
+  <g>
+    <rect x="276" y="206" width="14" height="58" fill="#59483a"/>
+    <path d="M282 188 C 266 170 292 164 282 144 C 274 128 296 120 290 102" fill="none" stroke="#f1eee6" stroke-linecap="round" stroke-width="2" opacity=".5"/>
+
+    <rect x="286" y="250" width="108" height="82" fill="url(#walden-cabin)"/>
+    <rect x="394" y="256" width="32" height="76" fill="#6d4b35"/>
+    <path d="M262 252 L340 196 L472 252 Z" fill="#3d413b"/>
+    <path d="M262 252 L340 196 L472 252" fill="none" stroke="#d8c7ac" stroke-opacity=".25" stroke-width="1.5"/>
+    <path d="M340 196 V252" fill="none" stroke="#2f332f" stroke-opacity=".55" stroke-width="1.4"/>
+
+    <g fill="none" stroke="#5b3f2c" stroke-opacity=".5" stroke-width="1.2">
+      <path d="M290 270 H386 M290 286 H386 M290 302 H386 M290 318 H386"/>
+    </g>
+
+    <rect x="316" y="282" width="26" height="50" rx="1" fill="#4c392b"/>
+    <circle cx="337" cy="308" r="1.6" fill="#d9b57b"/>
+
+    <rect x="356" y="272" width="30" height="28" rx="1" fill="#e3b170"/>
+    <path d="M371 272 V300 M356 286 H386" fill="none" stroke="#5b3e2b" stroke-width="1.8"/>
+    <rect x="356" y="272" width="30" height="28" rx="1" fill="none" stroke="#5b3e2b" stroke-width="1.6"/>
+    <rect x="348" y="300" width="46" height="5" rx="1" fill="#c4945c"/>
+
+    <rect x="404" y="272" width="18" height="22" rx="1" fill="#e3b170"/>
+    <path d="M413 272 V294 M404 283 H422" fill="none" stroke="#5b3e2b" stroke-width="1.5"/>
+    <rect x="404" y="272" width="18" height="22" rx="1" fill="none" stroke="#5b3e2b" stroke-width="1.4"/>
+  </g>
+
+  <g transform="translate(474 388)">
+    <path d="M0 8 C 32 18 90 18 124 6 L112 24 C 84 32 38 32 14 25 Z" fill="#514338"/>
+    <path d="M-8 6 C 28 15 96 15 132 2" fill="none" stroke="#d8c7ad" stroke-width="2" stroke-linecap="round" opacity=".65"/>
+    <path d="M18 16 C 26 24 34 24 42 16 M64 19 C 74 29 86 28 98 16" fill="none" stroke="#c4d2cd" stroke-width="1.4" stroke-linecap="round" opacity=".75"/>
+    <path d="M56 13 L84 -24" fill="none" stroke="#d8c7ad" stroke-width="2.2" stroke-linecap="round"/>
+    <ellipse cx="88" cy="-27" rx="7" ry="3" fill="#d8c7ad" transform="rotate(-35 88 -27)"/>
+  </g>
+
+  <g>
+    <path d="M0 508 C 78 478 150 486 228 502 C 306 518 392 510 462 530 C 506 542 538 552 560 560 L0 560 Z" fill="#5d6c5b"/>
+    <path d="M800 492 C 722 480 638 492 570 510 C 520 524 474 542 438 560 L800 560 Z" fill="#657461"/>
+    <path d="M0 534 C 62 512 148 518 206 540 L224 560 L0 560 Z" fill="#4c5d4f"/>
+  </g>
+
+  <g fill="none" stroke="#3f5447" stroke-linecap="round" stroke-width="2">
+    <path d="M718 478 C 713 454 721 438 731 424"/>
+    <path d="M730 490 C 731 464 742 446 753 438"/>
+    <path d="M708 494 C 701 476 702 462 708 448"/>
+  </g>
+  <g fill="#54624f">
+    <ellipse cx="731" cy="422" rx="5" ry="13" transform="rotate(26 731 422)"/>
+    <ellipse cx="752" cy="436" rx="5" ry="13" transform="rotate(48 752 436)"/>
+    <ellipse cx="707" cy="447" rx="4.5" ry="12" transform="rotate(-20 707 447)"/>
+  </g>
+
+  <rect width="800" height="560" filter="url(#walden-grain)" opacity=".17" style="mix-blend-mode:multiply"/>
+</svg>
