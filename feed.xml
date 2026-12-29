@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>素履 · 写给日常的慢笔记</title>
+    <link>https://12344kk.github.io/sulv-blog/</link>
+    <atom:link href="https://12344kk.github.io/sulv-blog/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>素履是一个关于日常、阅读与行走的个人博客。不追热点，只写值得反复看的事。</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <generator>素履静态博客生成器</generator>
+    <item>
+      <title>把日子过成一张留白的纸</title>
+      <link>https://12344kk.github.io/sulv-blog/posts/paper-days.html</link>
+      <guid isPermaLink="true">https://12344kk.github.io/sulv-blog/posts/paper-days.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>我们总想把日程填满，仿佛空白就是浪费。可一张纸真正好看的，往往不是写满的部分，而是那些没有被写下的地方。</description>
+      <category>日常</category>
+      <category>留白</category>
+      <category>慢生活</category>
+    </item>
+    <item>
+      <title>重读《瓦尔登湖》：一个人需要多少东西</title>
+      <link>https://12344kk.github.io/sulv-blog/posts/walden.html</link>
+      <guid isPermaLink="true">https://12344kk.github.io/sulv-blog/posts/walden.html</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>梭罗在湖边住了两年两个月零两天。他带去的不是一份必需品清单，而是一个问题：生活到底需要多少东西？</description>
+      <category>阅读</category>
+      <category>梭罗</category>
+      <category>简朴</category>
+    </item>
+    <item>
+      <title>城市散步学：不带目的地的出门</title>
+      <link>https://12344kk.github.io/sulv-blog/posts/city-walks.html</link>
+      <guid isPermaLink="true">https://12344kk.github.io/sulv-blog/posts/city-walks.html</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>散步不是从 A 点到 B 点。把地图收起来，沿着树影和好奇心走，熟悉的街道会重新长出细节。</description>
+      <category>散步</category>
+      <category>城市</category>
+      <category>观察</category>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,198 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760" role="img" aria-labelledby="desk-title desk-desc">
+  <title id="desk-title">窗边的书桌</title>
+  <desc id="desk-desc">朝南的窗前放着一张木书桌，桌上有书、热茶和信封，窗台上是一盆绿植，窗外是暖色的太阳、远山和树。</desc>
+  <defs>
+    <linearGradient id="desk-wall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ece2d3"/>
+      <stop offset="1" stop-color="#ded2c1"/>
+    </linearGradient>
+    <linearGradient id="desk-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d5e2dc"/>
+      <stop offset="0.58" stop-color="#e2e3d7"/>
+      <stop offset="1" stop-color="#ead9c0"/>
+    </linearGradient>
+    <linearGradient id="desk-floor" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d7c2aa"/>
+      <stop offset="1" stop-color="#c8af93"/>
+    </linearGradient>
+    <linearGradient id="desk-top" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a98665"/>
+      <stop offset="1" stop-color="#957151"/>
+    </linearGradient>
+    <linearGradient id="desk-front" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#806046"/>
+      <stop offset="1" stop-color="#6d4f36"/>
+    </linearGradient>
+    <linearGradient id="desk-leg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#76573d"/>
+      <stop offset="0.5" stop-color="#846247"/>
+      <stop offset="1" stop-color="#654a34"/>
+    </linearGradient>
+    <clipPath id="desk-window-clip">
+      <rect x="132" y="84" width="336" height="324"/>
+    </clipPath>
+    <filter id="desk-grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".82" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+  </defs>
+
+  <!-- 墙面与地板 -->
+  <rect width="600" height="760" fill="url(#desk-wall)"/>
+  <path d="M0 92 C 90 160 64 300 118 400" fill="none" stroke="#f7f0e5" stroke-opacity=".28" stroke-width="46"/>
+  <rect y="696" width="600" height="64" fill="url(#desk-floor)"/>
+  <rect y="686" width="600" height="13" fill="#f0e7d9"/>
+  <path d="M0 699 H600" fill="none" stroke="#b19a80" stroke-opacity=".55" stroke-width="1.2"/>
+
+  <!-- 窗框 -->
+  <rect x="116" y="72" width="384" height="366" rx="2" fill="#c2b09a" opacity=".34"/>
+  <rect x="108" y="62" width="384" height="366" rx="3" fill="#f5eee1" stroke="#5c5042" stroke-width="2.4"/>
+  <rect x="132" y="84" width="336" height="324" fill="url(#desk-sky)" stroke="#5c5042" stroke-width="1.4"/>
+
+  <!-- 窗外的风景 -->
+  <g clip-path="url(#desk-window-clip)">
+    <circle cx="394" cy="158" r="68" fill="#dfa27f" opacity=".22"/>
+    <circle cx="394" cy="158" r="42" fill="#d58b64"/>
+    <circle cx="394" cy="158" r="58" fill="none" stroke="#f5e4cd" stroke-opacity=".3" stroke-width="1.2" stroke-dasharray="1 8" stroke-linecap="round"/>
+
+    <g fill="none" stroke="#607062" stroke-width="1.5" stroke-linecap="round" opacity=".65">
+      <path d="M204 122 C 210 116 216 116 222 122 C 228 116 234 116 240 122"/>
+      <path d="M242 146 C 247 141 252 141 257 146 C 262 141 267 141 272 146"/>
+    </g>
+
+    <path d="M136 302 C 190 274 232 286 276 292 C 328 300 366 278 410 278 C 440 278 458 286 468 296 L468 408 L136 408 Z" fill="#a8b7a5"/>
+    <path d="M136 334 C 184 308 232 316 278 330 C 332 346 386 322 422 314 C 444 310 458 316 468 322 L468 408 L136 408 Z" fill="#8b9b86"/>
+
+    <g fill="#6d826e">
+      <path d="M172 300 L146 356 L160 356 L138 396 L178 396 L156 356 L170 356 Z"/>
+      <path d="M172 286 L150 334 L162 334 L144 370 L178 370 L160 334 L172 334 Z" opacity=".85"/>
+      <path d="M436 268 L404 338 L422 338 L392 390 L456 390 L426 338 L444 338 Z"/>
+      <path d="M436 248 L410 308 L424 308 L400 352 L460 352 L436 308 L450 308 Z" opacity=".85"/>
+    </g>
+    <g fill="#594b3c">
+      <rect x="170" y="360" width="5" height="45"/>
+      <rect x="434" y="346" width="5" height="60"/>
+    </g>
+    <g fill="#7f917b">
+      <circle cx="244" cy="392" r="22"/>
+      <circle cx="278" cy="400" r="17" fill="#73876f"/>
+      <circle cx="218" cy="400" r="15" fill="#889a82"/>
+    </g>
+    <path d="M136 398 C 190 386 236 394 280 400 C 330 406 390 398 468 392 L468 408 L136 408 Z" fill="#73866f"/>
+  </g>
+
+  <!-- 窗棂 -->
+  <g fill="#f4eddf" stroke="#655848" stroke-width="1.1">
+    <rect x="294" y="84" width="12" height="324"/>
+    <rect x="132" y="240" width="336" height="12"/>
+  </g>
+  <g fill="none" stroke="#fbf6ec" stroke-opacity=".55" stroke-width="1.2">
+    <path d="M297 90 V402"/>
+    <path d="M138 243 H462"/>
+  </g>
+
+  <!-- 窗台 -->
+  <rect x="108" y="445" width="384" height="10" fill="#b29a80" opacity=".3"/>
+  <rect x="94" y="428" width="412" height="18" rx="2" fill="#ceb697" stroke="#5c5042" stroke-width="1.8"/>
+  <path d="M104 433 H496" fill="none" stroke="#ead7bc" stroke-opacity=".6" stroke-width="1.2"/>
+
+  <!-- 窗台上的绿植 -->
+  <g>
+    <g fill="none" stroke="#4f6452" stroke-width="1.9" stroke-linecap="round">
+      <path d="M444 382 C 442 354 445 322 444 290"/>
+      <path d="M444 350 C 428 334 418 318 414 302"/>
+      <path d="M444 338 C 462 320 472 306 480 292"/>
+      <path d="M444 314 C 432 298 428 282 426 268"/>
+      <path d="M444 310 C 458 294 466 278 468 264"/>
+    </g>
+    <g fill="#667b66">
+      <path d="M444 290 C 437 276 437 262 444 250 C 451 262 451 276 444 290 Z"/>
+      <path d="M414 302 C 400 300 390 292 384 280 C 398 278 410 286 414 302 Z"/>
+      <path d="M480 292 C 493 287 503 278 507 266 C 494 266 482 275 480 292 Z"/>
+      <path d="M426 268 C 417 258 414 246 417 234 C 427 243 431 254 426 268 Z" fill="#7c9078"/>
+    </g>
+    <g fill="#7c9078">
+      <path d="M468 264 C 476 251 487 243 499 241 C 494 253 483 262 468 264 Z"/>
+      <path d="M444 276 C 439 264 441 250 449 240 C 454 252 452 264 444 276 Z" fill="#59705d"/>
+    </g>
+    <path d="M414 386 H474 L464 431 H425 Z" fill="#b55a3d" stroke="#5d4434" stroke-width="1.6"/>
+    <rect x="409" y="379" width="70" height="11" rx="4" fill="#c36a4a" stroke="#5d4434" stroke-width="1.4"/>
+    <path d="M425 399 H463" fill="none" stroke="#8f402a" stroke-width="1.2" opacity=".5"/>
+    <path d="M432 393 C 441 398 450 398 458 393" fill="none" stroke="#f0b89d" stroke-width="1.2" opacity=".5"/>
+  </g>
+
+  <!-- 书桌 -->
+  <ellipse cx="302" cy="712" rx="238" ry="12" fill="#5e4532" opacity=".16"/>
+  <g fill="url(#desk-leg)">
+    <path d="M74 552 H99 L92 708 H79 Z"/>
+    <path d="M501 552 H526 L521 708 H508 Z"/>
+  </g>
+  <g fill="none" stroke="#4d3827" stroke-opacity=".35" stroke-width="1.2">
+    <path d="M81 560 L85 700"/>
+    <path d="M516 560 L514 700"/>
+  </g>
+  <rect x="54" y="528" width="492" height="32" fill="#72543a"/>
+  <rect x="58" y="530" width="484" height="3" fill="#8d6b4d" opacity=".65"/>
+  <rect x="260" y="538" width="80" height="13" rx="2" fill="none" stroke="#4f3826" stroke-opacity=".65" stroke-width="1.2"/>
+  <circle cx="300" cy="544.5" r="2.3" fill="#d8b27c"/>
+  <path d="M28 505 L70 475 H530 L572 505 Z" fill="url(#desk-top)"/>
+  <path d="M42 501 L78 478 H522 L558 501 Z" fill="none" stroke="#c19c78" stroke-opacity=".38" stroke-width="1.2"/>
+  <rect x="28" y="504" width="544" height="23" rx="2" fill="url(#desk-front)"/>
+  <path d="M31 506 H569" fill="none" stroke="#b18b67" stroke-opacity=".55" stroke-width="1.3"/>
+  <g fill="none" stroke="#4d3726" stroke-opacity=".28" stroke-width="1.1">
+    <path d="M86 486 C 154 484 214 486 270 485"/>
+    <path d="M330 482 C 402 480 466 482 524 480"/>
+    <path d="M130 494 C 210 492 294 494 370 492"/>
+  </g>
+
+  <!-- 桌上的书 -->
+  <g>
+    <rect x="56" y="474" width="152" height="16" rx="3" fill="#a94c31" stroke="#583a28" stroke-width="1.2"/>
+    <rect x="65" y="477" width="133" height="3" rx="1.5" fill="#f1e2ce" opacity=".65"/>
+    <path d="M68 482 H196" fill="none" stroke="#5c3825" stroke-width="1" opacity=".35"/>
+
+    <rect x="70" y="458" width="126" height="16" rx="3" fill="#6d806b" stroke="#3e4c3e" stroke-width="1.2"/>
+    <rect x="79" y="461" width="107" height="3" rx="1.5" fill="#f0e6d5" opacity=".65"/>
+    <path d="M82 466 H184" fill="none" stroke="#3e4c3e" stroke-width="1" opacity=".3"/>
+
+    <rect x="79" y="444" width="108" height="14" rx="3" fill="#d0b796" stroke="#6b563f" stroke-width="1.2"/>
+    <rect x="87" y="447" width="91" height="3" rx="1.5" fill="#f8f0e4" opacity=".7"/>
+    <path d="M172 444 C 176 432 177 424 181 418" fill="none" stroke="#a94c31" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- 桌上的信封 -->
+  <g transform="rotate(-7 242 476)">
+    <rect x="210" y="458" width="64" height="34" rx="2" fill="#f2e8d8" stroke="#7d6a55" stroke-width="1.2"/>
+    <path d="M212 461 L242 479 L272 461" fill="none" stroke="#b6a38a" stroke-width="1.2" stroke-linejoin="round"/>
+    <circle cx="242" cy="478" r="4.2" fill="#ab4e32"/>
+    <path d="M239 478 H245 M242 475 V481" fill="none" stroke="#f8efe2" stroke-width=".9"/>
+  </g>
+
+  <!-- 马克杯与热气 -->
+  <g>
+    <g fill="none" stroke="#f7f0e5" stroke-width="2.4" stroke-linecap="round" opacity=".72">
+      <path d="M348 436 C 338 418 360 410 348 388"/>
+      <path d="M365 432 C 355 414 378 402 366 380"/>
+    </g>
+    <path d="M394 458 C 408 452 414 466 406 477 C 400 485 393 486 388 483" fill="none" stroke="#d8c7b3" stroke-width="5" stroke-linecap="round"/>
+    <path d="M338 452 H386 L378 487 C 377 491 348 491 346 487 Z" fill="#efe3d1" stroke="#5c4b3a" stroke-width="1.5"/>
+    <path d="M340 454 C 351 460 369 460 384 454" fill="none" stroke="#c9b69f" stroke-width="1.3"/>
+    <ellipse cx="362" cy="451" rx="23.5" ry="6.8" fill="#6b4a37" stroke="#5c4b3a" stroke-width="1.5"/>
+    <ellipse cx="357" cy="449.5" rx="11" ry="2.6" fill="#c18c65" opacity=".45"/>
+    <path d="M352 466 C 357 468 364 468 370 466" fill="none" stroke="#c7b49d" stroke-width="1.2" opacity=".7"/>
+  </g>
+
+  <!-- 靠墙的小画框 -->
+  <g transform="rotate(2 508 460)">
+    <rect x="468" y="426" width="82" height="68" rx="2" fill="#6d513a" stroke="#4d3828" stroke-width="1.5"/>
+    <rect x="476" y="434" width="66" height="52" fill="#dbe4dc"/>
+    <circle cx="513" cy="451" r="9.5" fill="#c97053"/>
+    <path d="M476 472 C 492 458 506 464 520 468 C 530 454 539 450 542 452 L542 486 H476 Z" fill="#8d9e89"/>
+    <path d="M476 480 C 496 470 516 478 542 470 L542 486 H476 Z" fill="#758973"/>
+    <rect x="476" y="434" width="66" height="52" fill="none" stroke="#5c4a38" stroke-width="1.2"/>
+    <rect x="517" y="490" width="28" height="9" rx="1.5" fill="#5b4230"/>
+  </g>
+
+  <!-- 纸纹 -->
+  <rect width="600" height="760" filter="url(#desk-grain)" opacity=".16" style="mix-blend-mode:multiply"/>
+</svg>
